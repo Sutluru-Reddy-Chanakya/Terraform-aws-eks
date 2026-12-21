@@ -20,7 +20,10 @@ variable "sg_names" {
         # Openvpn
         "openvpn",
 
-        "eks_control_plane", "eks_node"
+        "eks_control_plane", "eks_node",
+
+         # Ingress ALB
+        "ingress_alb"
     ]
 }
 
